@@ -1,0 +1,3 @@
+- Import the data in the database
+- Write a rest api to filter all the data based on the parameters (category, branch, suppliers, article_no) --> Then group them  by all (category, branch, suppliers, article_no) --> Then find the total total_cost, net_amount, qty
+- Send this data to the frontend
